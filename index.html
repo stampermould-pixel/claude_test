@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello Claude</title>
+  <style>
+    /* Soft, low-saturation blue with dark text for comfortable reading */
+    body {
+      background-color: #208ad6;
+      color: #1f2d3a;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello Claude</h1>
+  <button type="button" id="greet-button">Click me</button>
+  <p id="greeting" role="status"></p>
+  <script>
+    // Show the greeting when the button is clicked
+    document.getElementById("greet-button").addEventListener("click", () => {
+      document.getElementById("greeting").textContent = "Good Morning!";
+    });
+  </script>
+</body>
+</html>
